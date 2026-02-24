@@ -1,0 +1,15 @@
+type ReadAssetValueItem {
+  s3_key: String!
+  ask_id: String!
+  measure: String!
+  interval: Int!
+}
+
+type ReadAssetValue {
+  items: [ReadAssetValueItem]!
+  misc_output: String!
+}
+
+type Query {
+  ReadAssetValue: ReadAssetValue!
+}
